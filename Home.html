@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Henny Penny', cursive;
+      background-color: #001f3f;
+      color: #FFD1DC;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background-color: #001f3f;
+      padding: 10px 0;
+      text-align: center;
+    }
+    nav a {
+      color: #FF69B4;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #FFD1DC;
+    }
+    main {
+      flex: 1;
+      padding: 20px;
+      animation: fadeIn 1.5s ease-in;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    table {
+      width: 80%;
+      margin: 20px auto;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #FFD1DC;
+      padding: 10px;
+    }
+    th {
+      background-color: #001f3f;
+      color: #FF69B4;
+    }
+    td {
+      background-color: #003366;
+    }
+    .profile-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    img.profile {
+      border: 2px solid #FFD1DC;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      animation: fadeIn 2s ease-in;
+      display: block;
+    }
+    
+    footer {
+      text-align: center;
+      padding: 10px;
+      background-color: #001f3f;
+      color: #FFD1DC;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    #profile {
+        text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="Home.html">Home</a>
+      <a href="Contact.html">Contacts</a>
+      <a href="About.html">About Me</a>
+      <a href="Hobby.html">Hobby</a>
+    </nav>
+  </header>
+  <main>
+    <section id="profile" class="profile-section">
+      <img src="pfp.jpg" alt="Profile picture" class="profile" width="150" height="150">
+      <p>Name: James Carlo M. Torres</p>
+      <p>Age: 16</p>
+      <p>Sex: Male</p>
+      <p>Birth Date: October 20, 2009</p>
+      <p>Place of Birth: well-Family Midwife Clinic - Catalunan, Davao City</p>
+      <p>Address: Brgy. Reyes, Banga, South Cotabato</p>
+      <h2>Educational Background</h2>
+      <p>Elementary: Banga Evangelical Church</p>
+      <p>High School: Notre Dame Of Banga</p>
+      <p>College: UCSF: Undecided (Switzerland/New Zealand)</p>
+    </section>
+    <section id="preferences">
+      <table>
+        <thead>
+          <tr><th>Likes</th><th>Dislikes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sushi</td><td>Oily Foods</td></tr>
+          <tr><td>Kitkat</td><td>The heat</td></tr>
+          <tr><td>Going to church</td><td>Fried garlic bits</td></tr>
+          <tr><td>Matcha</td><td>Inconsistency</td></tr>
+          <tr><td>Kinilaw na tuna</td><td>Filipino-related subjects</td></tr>
+          <tr><td>Music</td><td>People who can't differentiate between "their" and "there"</td></tr>
+          <tr><td>Playing guitar</td><td>People who make playing instruments their personality</td></tr>
+          <tr><td>People who have the skils to back up their claims</td><td>People who act tough or "gangster" but can't form basic sentences (emphasis on basic)</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+  <center>
+  <footer>&copy; 2026 James Carlo M. Torres</footer></center>
+</body>
+</html>

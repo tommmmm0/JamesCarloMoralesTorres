@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Contacts</title>
+	<style>
+		body {
+			margin: 0;
+			padding: 0;
+			font-family: 'Henny Penny', cursive;
+			background-color: #001f3f;
+			color: #FFD1DC;
+			min-height: 100vh;
+			display: flex;
+			flex-direction: column;
+		}
+		header {
+			background-color: #001f3f;
+			padding: 10px 0;
+			text-align: center;
+		}
+		nav a {
+			color: #FF69B4;
+			margin: 0 15px;
+			text-decoration: none;
+			font-weight: bold;
+			transition: color 0.3s;
+		}
+		nav a:hover {
+			color: #FFD1DC;
+		}
+		main {
+			flex: 1;
+			padding: 20px;
+			animation: fadeIn 1.5s ease-in;
+		}
+		h1 {
+			text-align: center;
+			font-size: 2.5em;
+			margin-bottom: 30px;
+		}
+		table {
+			width: 80%;
+			margin: 20px auto;
+			border-collapse: collapse;
+		}
+		th, td {
+			border: 1px solid #FFD1DC;
+			padding: 10px;
+			text-align: center;
+		}
+		th {
+			background-color: #001f3f;
+			color: #FF69B4;
+		}
+		td {
+			background-color: #003366;
+		}
+		a.return {
+			color: #FF69B4;
+			text-decoration: none;
+			font-weight: bold;
+		}
+		a.return:hover {
+			color: #FFD1DC;
+		}
+		footer {
+			background-color: #001f3f;
+			text-align: center;
+			padding: 10px;
+			color: #FFD1DC;
+		}
+		@keyframes fadeIn {
+			from { opacity: 0; }
+			to   { opacity: 1; }
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<nav>
+			<a href="Home.html">Home</a>
+			<a href="Contact.html">Contacts</a>
+			<a href="About.html">About Me</a>
+			<a href="Hobby.html">Hobby</a>
+		</nav>
+	</header>
+	<main>
+		<h1>All My Contacts Page</h1>
+		<table>
+			<tr>
+				<th>Number</th>
+				<th>Online</th>
+				<th>Email</th>
+			</tr>
+			<tr>
+				<td>+63 948 603 7517</td>
+				<td>James Carlo Torres - Facebook</td>
+				<td>jt9114943@gmail.com</td>
+			</tr>
+		</table>
+		<center> 
+		<p><a href="Home.html" class="return">Return</a></p></center>
+	</main>
+	<footer>&copy; 2026 James Carlo M. Torres</footer>
+</body>
+</html>

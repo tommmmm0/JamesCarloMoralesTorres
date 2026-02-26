@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Hobbies</title>
+	<style>
+		body {
+			margin: 0;
+			padding: 0;
+			font-family: 'Henny Penny', cursive;
+			background-color: #001f3f;
+			color: #FFD1DC;
+			min-height: 100vh;
+			display: flex;
+			flex-direction: column;
+		}
+		header {
+			background-color: #001f3f;
+			padding: 10px 0;
+			text-align: center;
+		}
+		nav a {
+			color: #FF69B4;
+			margin: 0 15px;
+			text-decoration: none;
+			font-weight: bold;
+			transition: color 0.3s;
+		}
+		nav a:hover {
+			color: #FFD1DC;
+		}
+		main {
+			flex: 1;
+			padding: 20px;
+			animation: fadeIn 1.5s ease-in;
+		}
+		h1 {
+			font-size: 3em;
+			margin-top: 30px;
+			text-align: center;
+		}
+		p {
+			font-size: 1.5em;
+			margin: 25px auto;
+			max-width: 600px;
+			text-align: center;
+			animation: fadeIn 2s ease-in;
+		}
+		a.return {
+			color: #FF69B4;
+			text-decoration: none;
+			font-weight: bold;
+		}
+		a.return:hover {
+			color: #FFD1DC;
+		}
+		footer {
+			background-color: #001f3f;
+			text-align: center;
+			padding: 10px;
+			color: #FFD1DC;
+		}
+		@keyframes fadeIn {
+			from { opacity: 0; }
+			to   { opacity: 1; }
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<nav>
+			<a href="Home.html">Home</a>
+			<a href="Contact.html">Contacts</a>
+			<a href="About.html">About Me</a>
+			<a href="Hobby.html">Hobby</a>
+		</nav>
+	</header>
+	<main>
+		<h1>My Hobbies</h1>
+		<p>Reading comics, manhwas, manhuas, mangas, and books</p>
+		<p>Listening to music</p>
+		<p>Playing the electric guitar</p>
+		<p>Playing games on my phone</p>
+		<p>Photography</p>
+		<p><a href="Home.html" class="return">Return</a></p>
+	</main>
+	<footer>&copy; 2026 James Carlo M. Torres</footer>
+</body>
+</html>
